@@ -1,0 +1,31 @@
+.portfolio {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.portfolio li {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin: 0 1rem ;
+}
+
+.portfolio li .title {
+    font-size: 1.25rem;
+    margin-bottom: .5rem;
+    font-weight: 700;
+}
+
+.portfolio li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.portfolio li a:hover {
+    text-decoration: underline;
+}

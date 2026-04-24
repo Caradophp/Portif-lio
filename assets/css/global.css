@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans');
+
+* {
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+.main {
+    padding: 1rem;
+    border: 1px solid white;
+    border-radius: 10px;
+    margin: .7rem;
+}
+
+.main::before {
+    content: '';
+    background-image: url('/assets/img/cyber-security-experts-working-with-tech-devices-neon-lights.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: inline-block;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.main::after {
+    content: '';
+    background-image: url('/assets/img/cyber-security-experts-working-with-tech-devices-neon-lights.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: inline-block;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+
+@media only screen and (min-width: 600px) { 
+    
+    .main {
+        max-width: 1024px;
+        margin: 0 auto;
+    }
+
+    .main::before {
+        width: 70vh;
+    }
+
+    .main::after {
+        width: 70vh;
+    }
+
+}

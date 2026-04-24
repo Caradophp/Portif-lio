@@ -1,0 +1,51 @@
+.acordeon {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 1px solid #fff;
+    border-radius: 1rem;
+    margin: 1rem 0rem;
+    transition: 0.25s;
+}
+
+.acordeon.open,
+.acordeon:hover {
+    background-color: #55569E;
+    border-color: #55569E;
+}
+
+.acordeon .trigger i {
+    transition: 0.25s;
+}
+
+.acordeon.open .trigger i {
+    transform: rotate(180deg);
+}
+
+.acordeon .trigger {
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.acordeon .content {
+    overflow: hidden;
+    height: 0;
+    opacity: 0;
+    transition: 0.25s opacity ease-in-out;
+}
+
+.acordeon.open .content {
+    display: inline-block;
+    height: auto;
+    padding: 1rem;
+    opacity: 1;
+}

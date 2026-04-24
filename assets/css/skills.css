@@ -1,0 +1,41 @@
+.skills {
+    display: flex;
+    flex-direction: column;
+}
+
+.skills section ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.skills .tools {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills .tools li i {
+    font-size: 300%;
+}
+
+.characteristics {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+@media only screen and (min-width: 600px) {
+
+    .skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    
+}
